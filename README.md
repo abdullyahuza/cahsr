@@ -23,7 +23,7 @@ Over five training seeds on source-grouped splits, CAHSR made 152.2 ± 5.9 devel
 | Chapter section | Notebook | Result files |
 |---|---|---|
 | 4.1–4.4, Tables 3–8, Figures 4–6 (seeds 1–2) | `cahsr_vs_baseline_head_to_head.ipynb` with `SEED = 1` and `2` | `results/h2h_seed1_results_for_review.zip`, `results/h2h_seed2_results_for_review.zip` |
-| 4.1–4.4, Tables 3–8 (seeds 3–5, compute-matched blend, timing, sensitivity, label scrambling) | `rice_revision_seeds.ipynb` with `SEED = 3`, `4` and `5` | `results/rev_seed{3,4,5}_results_for_review.zip` |
+| 4.1–4.4, Tables 3–8 (seeds 3–5, compute-matched blend, timing, sensitivity, label scrambling) | `rice_revision_seeds.ipynb` with `SEED = 3`, `4` and `5`; `rice_revision_seeds_seed5_run.ipynb` is the seed 5 run with its outputs | `results/rev_seed{3,4,5}_results_for_review.zip` |
 | 4.5, Table 9, experiment A | `cahsr_confusion_aware.ipynb` | `results/cahsr_ca_results_for_review (1).zip` |
 | 4.5, Table 9, experiment B; 4.8, Table 14, Figure 8 | `rice_dino_fresh.ipynb` | `figures/data/fresh_predictions_new_source.csv` (the original zip was not kept) |
 | 4.5, Table 9, experiment C | `cahsr_dino_specialist.ipynb` | `results/cahsr_dino_results_for_review.zip` |
