@@ -55,7 +55,7 @@ The images were merged from three public datasets. Every image was matched to it
 
 | Source in the chapter | Dataset | Link | Licence |
 |---|---|---|---|
-| named | D. I. D. Saputra, *Rice Leafs Disease Dataset*, Kaggle, 2022 | https://www.kaggle.com/datasets/dedeikhsandwisaputra/rice-leafs-disease-dataset | Not stated on Kaggle («AUTHORS: confirm reuse terms with the dataset owner») |
+| named | D. I. D. Saputra, *Rice Leafs Disease Dataset*, Kaggle, 2022 | https://www.kaggle.com/datasets/dedeikhsandwisaputra/rice-leafs-disease-dataset | Not stated on Kaggle; used for research with citation |
 | r6k, rls | Y. Murtaza, *RICE Leaf Diseases*, Kaggle (a compilation of Roboflow exports) | https://www.kaggle.com/datasets/yusufmurtaza01/rice-leaf-diseases | CC0: Public Domain |
 | DSC | J. Shah, H. Prajapati and V. Dabhi, *Rice Leaf Diseases*, UCI Machine Learning Repository, 2017 | https://doi.org/10.24432/C5R013 | See the UCI page |
 
