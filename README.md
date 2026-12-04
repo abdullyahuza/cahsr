@@ -69,5 +69,8 @@ External test set: P. Petchiammal et al., *Paddy Doctor*, CODS-COMAD 2023, https
 
 ## Citation
 
-«AUTHORS: add the chapter citation once it is published.»
-# cahsr
+If you use this code or these results, please cite the chapter:
+
+S. M. Sakintudu, S. S. Acmali, S. M. Karim, A. Yahuza, M. A. A. Albayati and N. S. Ajoge, "CAHSR: An Empirical Evaluation of Confusion-Aware Hierarchical Specialist Refinement for Rice Leaf Disease Image Classification," in *Advances in Artificial Intelligence and Data Science: Methods, Systems, and Applications*, Karabük University Publications. «AUTHORS: add year, pages and DOI once published.»
+
+Repository: https://github.com/abdullyahuza/cahsr
