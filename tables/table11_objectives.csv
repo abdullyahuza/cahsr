@@ -1,0 +1,6 @@
+Objective,Where,Result
+1. Baseline single-stage model,Tables 3 and 7,"Flat ResNeXt-50: 96.2% development accuracy (mean of 2 seeds), 95.1% hold-out"
+2. Hierarchical algorithm,"Tables 2, 3 and 4","No reliable gain; 17.5 more development errors per seed than flat (p = 0.03, unadjusted)"
+3. Confidence-based handling of uncertain predictions,"Section 4.4, Table 5, Figure 6","Referral met 2 of 7 pass marks: 98.15% hold-out coverage, failed on new data"
+4. Comparison with the baseline,"Table 4, Figure 4",CAHSR passed 1 of 5 fixed checks and did not beat the baseline
+5. Cost of specialist refinement,Table 10,About twice the parameters; specialist used on 3% to 13% of images

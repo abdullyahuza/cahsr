@@ -1,0 +1,52 @@
+{
+ "checks": {
+  "1 fewer development errors pooled, p < 0.05": false,
+  "2 fewer development errors in every seed": false,
+  "3 no fold worse, averaged over seeds": true,
+  "4 fewer mean hold-out errors": true,
+  "5 no more diseased called healthy, all seeds": true
+ },
+ "passed_all": false,
+ "fold_errors_flat": [
+  44.4,
+  66.4,
+  46.2
+ ],
+ "fold_errors_cahsr": [
+  43.4,
+  62.8,
+  46.0
+ ],
+ "routed_share_dev": {
+  "1": 0.1262734584450402,
+  "2": 0.02975871313672922,
+  "3": 0.054691689008042894,
+  "4": 0.07801608579088472,
+  "5": 0.2758713136729222
+ },
+ "scramble_unchanged_all": true,
+ "blend_weights": {
+  "3": {
+   "0": 0.25,
+   "1": 0.25,
+   "2": 0.25
+  },
+  "4": {
+   "0": 0.5,
+   "1": 0.25,
+   "2": 0.5
+  },
+  "5": {
+   "0": 0.5,
+   "1": 0.5,
+   "2": 0.5
+  }
+ },
+ "gpu": {
+  "1": "Tesla T4",
+  "2": "Tesla T4",
+  "3": "Tesla T4",
+  "4": "Tesla T4",
+  "5": "Tesla T4"
+ }
+}

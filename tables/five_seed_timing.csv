@@ -1,0 +1,4 @@
+arm,ms_batch64_mean,ms_batch64_sd,ms_batch1_mean,ms_batch1_sd,share_to_dinov2
+Blend (compute-matched),12.195,0.975,59.218,3.426,1.000
+CAHSR,7.537,0.775,33.043,3.735,0.146
+Flat baseline,6.743,0.492,28.482,1.653,0.000

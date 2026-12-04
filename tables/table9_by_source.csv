@@ -1,0 +1,5 @@
+Source,Images,Flat accuracy %,Hierarchical base accuracy %,CAHSR accuracy %
+named,1946,98.07,97.43,97.25
+r6k,1711,94.10,93.78,94.18
+DSC,67,97.76,98.51,98.51
+rls,6,66.67,66.67,66.67

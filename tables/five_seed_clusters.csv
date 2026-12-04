@@ -1,0 +1,16 @@
+fold,clusters,seed
+0,bacterial_leaf_blight + brown_spot + leaf_blast,1
+1,bacterial_leaf_blight + brown_spot + leaf_blast,1
+2,bacterial_leaf_blight + brown_spot + leaf_blast,1
+0,brown_spot + leaf_blast,2
+1,brown_spot + leaf_blast,2
+2,bacterial_leaf_blight + brown_spot + leaf_blast,2
+0,brown_spot + leaf_blast,3
+1,bacterial_leaf_blight + brown_spot + leaf_blast,3
+2,bacterial_leaf_blight + brown_spot + leaf_blast,3
+0,brown_spot + leaf_blast,4
+1,bacterial_leaf_blight + brown_spot + leaf_blast,4
+2,brown_spot + leaf_blast,4
+0,bacterial_leaf_blight + brown_spot + leaf_blast,5
+1,bacterial_leaf_blight + brown_spot + leaf_blast,5
+2,bacterial_leaf_blight + brown_spot + leaf_blast,5

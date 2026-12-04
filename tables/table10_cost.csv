@@ -1,0 +1,3 @@
+Method,Networks,Parameters (millions),"Training minutes, 3 folds","Images sent to a second network, development %","Same, hold-out %"
+Flat,ResNeXt-50,22.99,8.52,0.00,0.00
+CAHSR,ResNeXt-50 + DINOv2 ViT-S/14 per cluster,44.62,10.83,7.80,8.68
