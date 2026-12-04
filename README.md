@@ -65,7 +65,7 @@ External test set: P. Petchiammal et al., *Paddy Doctor*, CODS-COMAD 2023, https
 
 ## Licence
 
-«AUTHORS: choose a licence for the code, for example MIT, and add a LICENSE file.»
+The code is released under the MIT License (see [LICENSE](LICENSE)). The images belong to their original datasets and are not covered by this licence; see [Data](#data) for their terms.
 
 ## Citation
 
